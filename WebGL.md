@@ -13,7 +13,8 @@ http://www.yiibai.com/webgl/webgl_basics.html  <br/>
 帧缓冲区的图形内存持有的场景数据的一部分，这个缓冲区包含细节如宽度和表面的高度(以像素为单位)，每个像素与它们的深度的颜色。<br/>
 存储到顶点数组后，我们将它们传递到使用这些缓冲区对象 WegGL 图形流水线。<br/>
 **## 网格** <br/>
-绘制2D或3D对象，webgl的api提供了2种方法，一个是drawArrays(),drawElements().
+绘制2D或3D对象，webgl的api提供了2种方法，一个是drawArrays(),drawElements().</br>
+创建一个webgl程序步骤：(1)初始化webgl绘图上下文 (2)初始化着色器程序 (3)建立模型和数据缓存 (4)完成绘制和动画 【过程式编程】
 
 
 
